@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="60" height="60" role="img" aria-label="Izald">
+  <!-- Logo Izald « Épure » (30/11/2026) : carré arrondi corail en léger dégradé, deux roues blanches qui se croisent -->
+  <defs>
+    <linearGradient id="izald-fond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8a5c"/>
+      <stop offset="1" stop-color="#ff5340"/>
+    </linearGradient>
+  </defs>
+  <rect width="60" height="60" rx="15" fill="url(#izald-fond)"/>
+  <rect x="1" y="1" width="58" height="58" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="1"/>
+  <circle cx="23" cy="30" r="11.25" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+  <circle cx="37" cy="30" r="11.25" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="3.5"/>
+</svg>

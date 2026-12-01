@@ -1,20 +1,22 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VéloSaaS · Le logiciel des loueurs de vélos</title>
+  <meta name="robots" content="noindex, nofollow">
+  <title>Izald · Le logiciel des loueurs de vélos</title>
   <meta name="description" content="Le logiciel tout-en-un des loueurs de vélos : planning, réservations, caisse, atelier et une page de réservation en ligne à leurs couleurs. Toute la solution pour un seul prix, sans commission sur les locations.">
-  <meta name="theme-color" content="#FAF6EF">
+  <meta name="theme-color" content="#f5f5f7">
   
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:site_name" content="VéloSaaS">
-  <meta property="og:title" content="VéloSaaS">
+  <meta property="og:site_name" content="Izald">
+  <meta property="og:title" content="Izald">
   <meta property="og:description" content="Le logiciel tout-en-un des loueurs de vélos : planning, réservations, caisse, atelier et une page de réservation en ligne à leurs couleurs. Toute la solution pour un seul prix, sans commission sur les locations.">
-  <link rel="icon" href="/velosaas-apercu/assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/velosaas-apercu/assets/polices/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/velosaas-apercu/assets/logo-izald.svg" type="image/svg+xml">
+  <link rel="preload" href="/velosaas-apercu/assets/polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/velosaas-apercu/assets/polices/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/velosaas-apercu/assets/css/izald.css">
   <link rel="stylesheet" href="/velosaas-apercu/assets/css/charte.css">
   <link rel="stylesheet" href="/velosaas-apercu/assets/css/site.css">
   <script>document.documentElement.classList.add("js")</script>
@@ -24,9 +26,10 @@
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
   <header class="entete" data-entete>
   <div class="conteneur entete__interieur">
-    <a class="logo" href="/velosaas-apercu/" aria-label="VéloSaaS, accueil">
-      <span class="logo__pastille"><svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="18.5" cy="17.5" r="3.5" /> <circle cx="5.5" cy="17.5" r="3.5" /> <circle cx="15" cy="5" r="1" /> <path d="M12 17.5V14l-3-3 4-3 2 3h2" /> </svg></span>
-      <span class="logo__nom">VéloSaaS</span>
+    <a class="logo" href="/velosaas-apercu/" aria-label="Izald, accueil">
+      
+<span class="logo__pastille" aria-hidden="true"><svg viewBox="0 0 60 60" focusable="false"><circle cx="23" cy="30" r="11.25" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="37" cy="30" r="11.25" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3.5"/></svg></span><span class="logo__nom">Izald</span>
+
     </a>
 
     <nav class="menu-principal" aria-label="Menu principal">
@@ -52,7 +55,9 @@
 
   <nav class="menu-mobile" id="menu-mobile" popover aria-label="Menu">
     <div class="menu-mobile__haut">
-      <span class="logo"><span class="logo__pastille"><svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="18.5" cy="17.5" r="3.5" /> <circle cx="5.5" cy="17.5" r="3.5" /> <circle cx="15" cy="5" r="1" /> <path d="M12 17.5V14l-3-3 4-3 2 3h2" /> </svg></span><span class="logo__nom">VéloSaaS</span></span>
+      <span class="logo">
+<span class="logo__pastille" aria-hidden="true"><svg viewBox="0 0 60 60" focusable="false"><circle cx="23" cy="30" r="11.25" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="37" cy="30" r="11.25" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3.5"/></svg></span><span class="logo__nom">Izald</span>
+</span>
       <button class="bouton-menu" type="button" popovertarget="menu-mobile" popovertargetaction="hide" aria-label="Fermer le menu">
         <svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg>
       </button>
@@ -141,7 +146,7 @@
         <p class="surtitre">Tout compris</p>
         <h2>Un seul prix. Tout est inclus.</h2>
         <p class="chapeau">Pas de module à 29 € par-ci, 19 € par-là : tout le logiciel est compris, dès le départ. Vous activez ce dont vous avez besoin, quand vous en avez besoin, sans changer de prix.</p>
-        <a class="bouton bouton--clair bouton--grand" href="/velosaas-apercu/tarifs/">Voir ce qui est inclus <svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a>
+        <a class="bouton bouton--principal bouton--grand" href="/velosaas-apercu/tarifs/">Voir ce qui est inclus <svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a>
       </div>
       <div class="tout-compris__chiffres">
         <div><strong>1</strong><span>seul prix, tout inclus</span></div>
@@ -195,7 +200,7 @@
         </ul>
       </div>
       <div class="atout__visuel" data-apparition style="--delai: .1s">
-        <figure class="remplissage" role="img" aria-label="Exemple sur un mois avec deux vélos et deux réservations, du 10 au 12 et du 20 au 25. Au hasard, elles tombent sur deux vélos différents et aucun vélo n'est libre tout le mois. Avec VéloSaaS, elles vont sur le même vélo et l'autre reste libre tout le mois pour une location longue.">
+        <figure class="remplissage" role="img" aria-label="Exemple sur un mois avec deux vélos et deux réservations, du 10 au 12 et du 20 au 25. Au hasard, elles tombent sur deux vélos différents et aucun vélo n'est libre tout le mois. Avec Izald, elles vont sur le même vélo et l'autre reste libre tout le mois pour une location longue.">
           <div class="remplissage__cas">
             <p class="remplissage__titre">Un vélo libre au hasard</p>
             <div class="remplissage__grille">
@@ -209,7 +214,7 @@
             <p class="remplissage__verdict remplissage__verdict--non"><svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg> Un client veut un vélo pour le mois : aucun n'est libre.</p>
           </div>
           <div class="remplissage__cas remplissage__cas--avec">
-            <p class="remplissage__titre">Avec VéloSaaS</p>
+            <p class="remplissage__titre">Avec Izald</p>
             <div class="remplissage__grille">
               <span class="remplissage__velo">Vélo A</span>
               <div class="remplissage__piste"><i style="grid-column: 10 / 13"></i><i style="grid-column: 20 / 26"></i></div>
@@ -286,7 +291,7 @@
   </figure>
 
         
-  <div class="puce puce--sapin atout__puce-haut-droite" aria-hidden="true">
+  <div class="puce puce--sombre atout__puce-haut-droite" aria-hidden="true">
     <span class="puce__icone"><svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /> </svg></span>
     <span class="puce__texte"><strong>Caution reçue de 600,00 €</strong><span>empreinte bancaire enregistrée</span></span>
   </div>
@@ -298,11 +303,11 @@
 </section>
 
 
-<section class="section section--creme-fonce" id="comparatif">
+<section class="section section--grise" id="comparatif">
   <div class="conteneur">
     
   <div class="titre-section " data-apparition>
-    <p class="surtitre">Aujourd&#39;hui / avec VéloSaaS</p>
+    <p class="surtitre">Aujourd&#39;hui / avec Izald</p>
     <h2>Ce qui change au quotidien</h2>
     <p class="chapeau">Comparé à un tableur ou à un logiciel classique, point par point.</p>
   </div>
@@ -316,7 +321,7 @@
 <div class="comparatif" data-apparition>
   <div class="comparatif__entete" aria-hidden="true">
     <span>Aujourd'hui</span>
-    <span>Avec VéloSaaS</span>
+    <span>Avec Izald</span>
   </div>
   <ul class="comparatif__liste">
     
@@ -718,7 +723,7 @@
 
 
     <div class="mosaique">
-      <article class="tuile tuile--large tuile--sapin" data-apparition>
+      <article class="tuile tuile--large tuile--sombre" data-apparition>
         <span class="icone-ronde"><svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z" /> <path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193" /> <circle cx="10.5" cy="6.5" r=".5" fill="currentColor" /> </svg></span>
         <h3>Les vrais tarifs de la location</h3>
         <p>Forfaits d'un jour, de 5 jours, d'un mois, à l'année. Le logiciel calcule la meilleure combinaison, applique le tarif réduit sur justificatif et vous laisse fixer un prix à la main au comptoir.</p>
@@ -816,7 +821,7 @@
           <p class="surtitre">À essayer tout de suite</p>
           <h2>Réservez comme le feront vos clients</h2>
           <p>Ouvrez la page de réservation d'un magasin de démonstration : choisissez des vélos, des dates, une formule. C'est la page que vos clients verront, à vos couleurs.</p>
-          <a class="bouton bouton--clair bouton--grand" href="https://velosaas.onrender.com/book/velodea" target="_blank" rel="noopener">Ouvrir la page de démonstration <svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg><span class="visuellement-cache"> (nouvel onglet)</span></a>
+          <a class="bouton bouton--principal bouton--grand" href="https://velosaas.onrender.com/book/velodea" target="_blank" rel="noopener">Ouvrir la page de démonstration <svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg><span class="visuellement-cache"> (nouvel onglet)</span></a>
         </div>
         <div class="bande-essai__visuel">
           <figure class="telephone ">
@@ -851,7 +856,7 @@
   <details>
     <summary>Prenez-vous une commission sur mes locations ? <svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="M12 5v14" /> </svg></summary>
     <div class="faq__reponse">
-      <p>Non. VéloSaaS ne prend aucune commission sur vos locations. Quand vos clients paient en ligne par carte, l'argent arrive directement sur votre compte, via Stripe.</p>
+      <p>Non. Izald ne prend aucune commission sur vos locations. Quand vos clients paient en ligne par carte, l'argent arrive directement sur votre compte, via Stripe.</p>
       <p>Les frais Stripe sur chaque paiement en ligne restent à votre charge : ils sont prélevés par Stripe, sans commission de notre part.</p>
     </div>
   </details>
@@ -899,8 +904,8 @@
         <h2>Et si on vous montrait le logiciel ?</h2>
         <p>Présentez-nous votre magasin en quelques lignes : nous vous recontactons pour une démonstration.</p>
         <div class="groupe-boutons groupe-boutons--centre">
-          <a class="bouton bouton--clair bouton--grand" href="/velosaas-apercu/demo/">Demander une démo <svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a>
-          <a class="bouton bouton--contour-clair bouton--grand" href="https://velosaas.onrender.com/book/velodea" target="_blank" rel="noopener">Essayer la réservation en ligne <svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg><span class="visuellement-cache"> (nouvel onglet)</span></a>
+          <a class="bouton bouton--principal bouton--grand" href="/velosaas-apercu/demo/">Demander une démo <svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a>
+          <a class="bouton bouton--secondaire bouton--grand" href="https://velosaas.onrender.com/book/velodea" target="_blank" rel="noopener">Essayer la réservation en ligne <svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg><span class="visuellement-cache"> (nouvel onglet)</span></a>
         </div>
       </div>
     </div>
@@ -911,7 +916,11 @@
   <footer class="pied">
   <div class="conteneur pied__grille">
     <div class="pied__marque">
-      <a class="logo" href="/velosaas-apercu/"><span class="logo__pastille"><svg class="icone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="18.5" cy="17.5" r="3.5" /> <circle cx="5.5" cy="17.5" r="3.5" /> <circle cx="15" cy="5" r="1" /> <path d="M12 17.5V14l-3-3 4-3 2 3h2" /> </svg></span><span class="logo__nom">VéloSaaS</span></a>
+      <a class="logo" href="/velosaas-apercu/">
+<span class="logo__pastille" aria-hidden="true"><svg viewBox="0 0 60 60" focusable="false"><circle cx="23" cy="30" r="11.25" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="37" cy="30" r="11.25" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3.5"/></svg></span><span class="logo__nom">Izald</span>
+</a>
+      <p class="pied__accroche">La location de vélos. <span>Simplement.</span></p>
+      <p class="pied__signature">Location · Réparation · Vente</p>
       <p>Le logiciel tout-en-un des loueurs de vélos, simple et en français.</p>
     </div>
     <nav class="pied__colonne" aria-label="Le logiciel">
@@ -939,7 +948,7 @@
     </nav>
   </div>
   <div class="conteneur pied__bas">
-    <p>© 2026 VéloSaaS</p>
+    <p>© 2026 Izald</p>
     <p>Aucun cookie, aucun traceur publicitaire.</p>
   </div>
 </footer>
