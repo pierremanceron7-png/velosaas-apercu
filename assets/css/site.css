@@ -387,6 +387,8 @@ a:hover { text-decoration-thickness: 2px; }
   transform: translateX(-24px);
 }
 .ecran img { width: 100%; }
+/* Capture en hauteur (fenêtre de signature) : moins large, pour ne pas écraser le texte à côté */
+.ecran--etroit { max-width: 460px; margin-inline: auto; }
 
 .telephone {
   margin: 0;
@@ -613,68 +615,6 @@ a:hover { text-decoration-thickness: 2px; }
 .tout-compris__inclus .icone { width: 1em; height: 1em; color: var(--iz-coral-clair); stroke-width: 2.4; }
 .tout-compris__inclus .tout-compris__nouveautes { display: flex; align-items: center; gap: 0.5rem; width: 100%; margin-top: 0.25rem; color: rgb(255 255 255 / 0.9); font-size: 1rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
 .tout-compris__inclus .tout-compris__nouveautes .icone { width: 1.15em; height: 1.15em; }
-
-/* 6.2 Illustration « un planning qui s'organise tout seul » (HTML/CSS) */
-.remplissage {
-  display: grid;
-  gap: 0.9rem;
-  margin: 0;
-  padding: clamp(1rem, 2.5vw, 1.5rem);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--card);
-  box-shadow: var(--shadow-lg);
-}
-.remplissage__cas { padding: 1.1rem 1.2rem 1rem; border-radius: var(--radius-md); background: var(--bg); }
-.remplissage__cas--avec { background: var(--iz-coral-voile); }
-.remplissage__titre {
-  margin-bottom: 0.85rem;
-  color: var(--muted);
-  font-size: 0.8125rem;
-  font-weight: 650;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-.remplissage__cas--avec .remplissage__titre { color: var(--iz-coral-text); }
-.remplissage__grille { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr); gap: 0.45rem 0.7rem; align-items: center; }
-.remplissage__velo { color: var(--ink); font-size: 0.8125rem; font-weight: 600; }
-.remplissage__piste {
-  display: grid;
-  grid-template-columns: repeat(30, minmax(0, 1fr));
-  height: 30px;
-  padding: 3px 0;
-  border-radius: 9px;
-  background-color: var(--card);
-  background-image: linear-gradient(90deg, rgb(0 0 0 / 0.06) 1px, transparent 1px);
-  background-size: calc(100% / 30) 100%;
-  box-shadow: inset 0 0 0 1px var(--line);
-}
-.remplissage__piste i {
-  grid-row: 1;
-  margin: 0 1px;
-  border: 1px solid #f5a987;
-  border-radius: 6px;
-  background: var(--iz-peche);
-}
-.remplissage__piste i.remplissage__libre {
-  display: grid;
-  place-items: center;
-  border: 1px dashed var(--iz-coral);
-  background: repeating-linear-gradient(135deg, var(--iz-coral-tint) 0 6px, #ffd9cf 6px 12px);
-  color: var(--iz-coral-text);
-  font-size: 0.75rem;
-  font-style: normal;
-  font-weight: 650;
-  white-space: nowrap;
-}
-.remplissage__axe { display: grid; grid-template-columns: repeat(30, minmax(0, 1fr)); }
-.remplissage__axe b { grid-row: 1; color: var(--muted); font-size: 0.6875rem; font-weight: 500; }
-.remplissage__verdict { display: flex; align-items: center; gap: 0.55rem; margin-top: 0.8rem; font-size: 0.9rem; font-weight: 600; line-height: 1.35; }
-.remplissage__verdict .icone { width: 22px; height: 22px; padding: 4px; border-radius: 50%; stroke-width: 2.6; }
-.remplissage__verdict--non { color: var(--ink-2); }
-.remplissage__verdict--non .icone { background: var(--bg-fonce); }
-.remplissage__verdict--oui { color: var(--iz-coral-text); }
-.remplissage__verdict--oui .icone { background: var(--iz-coral); color: #fff; }
 
 /* 6.3 bis Tableau « Aujourd'hui / avec » */
 .comparatif {
@@ -1183,6 +1123,9 @@ a:hover { text-decoration-thickness: 2px; }
 .fonction li + li { margin-top: 0.25rem; }
 .fonction li::marker { color: var(--iz-coral-text); }
 .groupe__visuels { position: sticky; top: calc(var(--hauteur-entete) + 90px); display: grid; gap: 1.25rem; }
+/* Groupe sans capture : les fonctions s'alignent sur toute la largeur */
+.groupe__corps--seul { grid-template-columns: minmax(0, 1fr); }
+.groupe__corps--seul .groupe__fonctions { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .groupe__visuels--duo { grid-template-columns: 1fr auto; align-items: end; }
 .groupe__visuels--duo .telephone { width: 200px; margin-left: -4rem; margin-bottom: -1.5rem; }
 
@@ -1448,6 +1391,7 @@ a:hover { text-decoration-thickness: 2px; }
   .groupe__corps { grid-template-columns: minmax(0, 1fr); }
   .groupe--inverse .groupe__fonctions { order: 0; }
   .groupe__visuels { position: static; }
+  .groupe__corps--seul .groupe__fonctions { grid-template-columns: minmax(0, 1fr); }
   .tarifs-carte { grid-template-columns: minmax(0, 1fr); }
   .tarifs-carte__cote { border-left: 0; border-top: 1px solid var(--line); }
   .contact { grid-template-columns: minmax(0, 1fr); }
